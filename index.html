@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <title>Meu Portfólio</title>
+</head>
+
+<body>
+    <header>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#projetos">Projetos</a>
+            <a href="#landing-pages">Landing Pages</a>
+            <a href="#sobre">Sobre</a>
+            <a href="#contato">Contato</a>
+        </nav>
+    </header>
+
+    <main class="container" id="home">
+        <div class="list">
+            <!-- ⭐ SLIDE 1 - VOLMANDAY -->
+            <div class="list-item" data-slide="volmanday">
+                <img src="./img/volmanday-preview.jpg" alt="Volmanday - Sistema de Gestão de Tarefas">
+                <div class="content">
+                    <span class="eyebrow">⭐ Projeto Full-Stack em Destaque</span>
+                    <h2 class="title">Volmanday · Gestão de Tarefas</h2>
+                    <p class="description">Sistema completo estilo Kanban com autenticação JWT, aprovação de usuários,
+                        assistência técnica e painel administrativo.</p>
+                    <div class="buttons">
+                        <button onclick="openVolmanday()">🔗 Ver Projeto</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- SLIDE 2 - EM CONSTRUÇÃO -->
+            <div class="list-item" data-slide="construcao"
+                style="background: #0a0a0a; display: flex; align-items: center; justify-content: center; position: absolute; width: 100%; height: 100%;">
+                <div style="text-align: center; color: #444; padding: 40px; position: relative; z-index: 2;">
+                    <span style="font-size: 4rem; display: block; margin-bottom: 16px;">🚧</span>
+                    <span
+                        style="font-size: 1.5rem; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: #555;">Em
+                        construção</span>
+                    <p style="font-size: 0.95rem; color: #333; margin-top: 12px; max-width: 400px;">🔗 Este projeto está
+                        sendo desenvolvido e em breve estará disponível</p>
+                </div>
+            </div>
+
+            <!-- SLIDE 3 - EM CONSTRUÇÃO -->
+            <div class="list-item" data-slide="construcao"
+                style="background: #0a0a0a; display: flex; align-items: center; justify-content: center; position: absolute; width: 100%; height: 100%;">
+                <div style="text-align: center; color: #444; padding: 40px; position: relative; z-index: 2;">
+                    <span style="font-size: 4rem; display: block; margin-bottom: 16px;">🚧</span>
+                    <span
+                        style="font-size: 1.5rem; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: #555;">Em
+                        construção</span>
+                    <p style="font-size: 0.95rem; color: #333; margin-top: 12px; max-width: 400px;">🔗 Este projeto está
+                        sendo desenvolvido e em breve estará disponível</p>
+                </div>
+            </div>
+
+            <!-- SLIDE 4 - EM CONSTRUÇÃO -->
+            <div class="list-item" data-slide="construcao"
+                style="background: #0a0a0a; display: flex; align-items: center; justify-content: center; position: absolute; width: 100%; height: 100%;">
+                <div style="text-align: center; color: #444; padding: 40px; position: relative; z-index: 2;">
+                    <span style="font-size: 4rem; display: block; margin-bottom: 16px;">🚧</span>
+                    <span
+                        style="font-size: 1.5rem; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: #555;">Em
+                        construção</span>
+                    <p style="font-size: 0.95rem; color: #333; margin-top: 12px; max-width: 400px;">🔗 Este projeto está
+                        sendo desenvolvido e em breve estará disponível</p>
+                </div>
+            </div>
+
+            <!-- SLIDE 5 - EM CONSTRUÇÃO -->
+            <div class="list-item" data-slide="construcao"
+                style="background: #0a0a0a; display: flex; align-items: center; justify-content: center; position: absolute; width: 100%; height: 100%;">
+                <div style="text-align: center; color: #444; padding: 40px; position: relative; z-index: 2;">
+                    <span style="font-size: 4rem; display: block; margin-bottom: 16px;">🚧</span>
+                    <span
+                        style="font-size: 1.5rem; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: #555;">Em
+                        construção</span>
+                    <p style="font-size: 0.95rem; color: #333; margin-top: 12px; max-width: 400px;">🔗 Este projeto está
+                        sendo desenvolvido e em breve estará disponível</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="thumb">
+            <!-- ⭐ THUMB 1 - VOLMANDAY -->
+            <div class="thumb-item" data-thumb="volmanday">
+                <img src="./img/volmanday-preview.jpg" alt="Volmanday - Gestão de Tarefas">
+                <div class="content">
+                    <h3>Volmanday</h3>
+                    <p>Full-Stack</p>
+                </div>
+            </div>
+
+            <!-- THUMB 2 - EM CONSTRUÇÃO -->
+            <div class="thumb-item" data-thumb="construcao"
+                style="background: #111; display: flex; align-items: center; justify-content: center; border-radius: 14px; border: 1px solid rgba(255,255,255,0.08);">
+                <div style="text-align: center; color: #666; padding: 10px;">
+                    <span style="font-size: 2rem; display: block; margin-bottom: 6px;">🚧</span>
+                    <span
+                        style="font-size: 0.65rem; font-weight: 500; letter-spacing: 0.05em; text-transform: uppercase;">Em
+                        construção</span>
+                </div>
+            </div>
+
+            <!-- THUMB 3 - EM CONSTRUÇÃO -->
+            <div class="thumb-item" data-thumb="construcao"
+                style="background: #111; display: flex; align-items: center; justify-content: center; border-radius: 14px; border: 1px solid rgba(255,255,255,0.08);">
+                <div style="text-align: center; color: #666; padding: 10px;">
+                    <span style="font-size: 2rem; display: block; margin-bottom: 6px;">🚧</span>
+                    <span
+                        style="font-size: 0.65rem; font-weight: 500; letter-spacing: 0.05em; text-transform: uppercase;">Em
+                        construção</span>
+                </div>
+            </div>
+
+            <!-- THUMB 4 - EM CONSTRUÇÃO -->
+            <div class="thumb-item" data-thumb="construcao"
+                style="background: #111; display: flex; align-items: center; justify-content: center; border-radius: 14px; border: 1px solid rgba(255,255,255,0.08);">
+                <div style="text-align: center; color: #666; padding: 10px;">
+                    <span style="font-size: 2rem; display: block; margin-bottom: 6px;">🚧</span>
+                    <span
+                        style="font-size: 0.65rem; font-weight: 500; letter-spacing: 0.05em; text-transform: uppercase;">Em
+                        construção</span>
+                </div>
+            </div>
+
+            <!-- THUMB 5 - EM CONSTRUÇÃO -->
+            <div class="thumb-item" data-thumb="construcao"
+                style="background: #111; display: flex; align-items: center; justify-content: center; border-radius: 14px; border: 1px solid rgba(255,255,255,0.08);">
+                <div style="text-align: center; color: #666; padding: 10px;">
+                    <span style="font-size: 2rem; display: block; margin-bottom: 6px;">🚧</span>
+                    <span
+                        style="font-size: 0.65rem; font-weight: 500; letter-spacing: 0.05em; text-transform: uppercase;">Em
+                        construção</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="arrows">
+            <button class="back" aria-label="Projeto anterior">&lt;</button>
+            <button class="next" aria-label="Próximo projeto">&gt;</button>
+        </div>
+    </main>
+
+    <!-- ===== SEÇÃO PROJETOS ===== -->
+    <section class="portfolio-section" id="projetos">
+        <div class="section-header">
+            <p class="section-tag">Projetos</p>
+            <h2>Trabalhos que ajudam negócios a crescerem</h2>
+            <p>Veja alguns exemplos de soluções que posso criar para clientes com foco em estratégia, estética e
+                resultado.</p>
+        </div>
+
+        <div class="project-grid">
+            <!-- ⭐ VOLMANDAY - DESTAQUE -->
+            <article class="project-card project-highlight">
+                <img src="./img/volmanday-preview.jpg" alt="Volmanday - Sistema de Gestão de Tarefas">
+                <div class="card-content">
+                    <span
+                        style="background: #F57C00; color: #000; padding: 2px 14px; border-radius: 999px; font-size: 0.7rem; font-weight: 700; display: inline-block; margin-bottom: 8px;">⭐
+                        Destaque Full-Stack</span>
+                    <h3>Volmanday · Gestão de Tarefas</h3>
+                    <p>Sistema completo estilo Kanban com autenticação JWT, aprovação de usuários, assistência técnica e
+                        painel administrativo.</p>
+                    <div style="display: flex; flex-wrap: wrap; gap: 6px; margin: 10px 0;">
+                        <span
+                            style="background:#339933; color:#fff; padding:2px 12px; border-radius:999px; font-size:0.65rem; font-weight:600;">Node.js</span>
+                        <span
+                            style="background:#4479A1; color:#fff; padding:2px 12px; border-radius:999px; font-size:0.65rem; font-weight:600;">MySQL</span>
+                        <span
+                            style="background:#000; color:#ffd700; padding:2px 12px; border-radius:999px; font-size:0.65rem; font-weight:600;">JWT</span>
+                        <span
+                            style="background:#F57C00; color:#fff; padding:2px 12px; border-radius:999px; font-size:0.65rem; font-weight:600;">Kanban</span>
+                        <span
+                            style="background:#2196F3; color:#fff; padding:2px 12px; border-radius:999px; font-size:0.65rem; font-weight:600;">API
+                            REST</span>
+                    </div>
+                    <a href="#" onclick="openVolmanday()" style="color: #F57C00; font-weight: 700;">🔗 Ver Projeto
+                        Completo →</a>
+                </div>
+            </article>
+
+            <!-- CARD 2 - EM BREVE -->
+            <article class="project-card"
+                style="background: #111; border: 1px solid rgba(255,255,255,0.06); display: flex; align-items: center; justify-content: center; min-height: 320px;">
+                <div style="text-align: center; color: #555; padding: 30px;">
+                    <span style="font-size: 3rem; display: block; margin-bottom: 12px;">🚀</span>
+                    <span
+                        style="font-size: 1.1rem; font-weight: 600; letter-spacing: 0.05em; text-transform: uppercase; color: #666;">Em
+                        breve</span>
+                    <p style="font-size: 0.85rem; color: #444; margin-top: 8px;">🔗 Novo projeto em desenvolvimento</p>
+                </div>
+            </article>
+
+            <!-- CARD 3 - EM BREVE -->
+            <article class="project-card"
+                style="background: #111; border: 1px solid rgba(255,255,255,0.06); display: flex; align-items: center; justify-content: center; min-height: 320px;">
+                <div style="text-align: center; color: #555; padding: 30px;">
+                    <span style="font-size: 3rem; display: block; margin-bottom: 12px;">🚀</span>
+                    <span
+                        style="font-size: 1.1rem; font-weight: 600; letter-spacing: 0.05em; text-transform: uppercase; color: #666;">Em
+                        breve</span>
+                    <p style="font-size: 0.85rem; color: #444; margin-top: 8px;">🔗 Novo projeto em desenvolvimento</p>
+                </div>
+            </article>
+
+            <!-- CARD 4 - EM BREVE -->
+            <article class="project-card"
+                style="background: #111; border: 1px solid rgba(255,255,255,0.06); display: flex; align-items: center; justify-content: center; min-height: 320px;">
+                <div style="text-align: center; color: #555; padding: 30px;">
+                    <span style="font-size: 3rem; display: block; margin-bottom: 12px;">🚀</span>
+                    <span
+                        style="font-size: 1.1rem; font-weight: 600; letter-spacing: 0.05em; text-transform: uppercase; color: #666;">Em
+                        breve</span>
+                    <p style="font-size: 0.85rem; color: #444; margin-top: 8px;">🔗 Novo projeto em desenvolvimento</p>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <!-- ===== SEÇÃO LANDING PAGES ===== -->
+    <section class="portfolio-section" id="landing-pages">
+        <div class="section-header">
+            <p class="section-tag">Landing Pages</p>
+            <h2>Páginas que convertem visitantes em clientes</h2>
+            <p>Landing pages desenvolvidas com foco em design persuasivo, usabilidade e alta taxa de conversão.</p>
+        </div>
+
+        <div class="project-grid">
+            <!-- ⭐ BARBEARIA - DESTAQUE -->
+            <article class="project-card project-highlight">
+                <img src="./img/barbearia.jpg" alt="Landing Page para Barbearia">
+                <div class="card-content">
+                    <span
+                        style="background: #8B4513; color: #fff; padding: 2px 14px; border-radius: 999px; font-size: 0.7rem; font-weight: 700; display: inline-block; margin-bottom: 8px;">✂️
+                        Landing Page</span>
+                    <h3>Vintage Barber · Barbearia</h3>
+                    <p>Landing page completa para barbearia com serviços, depoimentos, agendamento e identidade visual
+                        sofisticada.</p>
+                    <div style="display: flex; flex-wrap: wrap; gap: 6px; margin: 10px 0;">
+                        <span
+                            style="background:#000; color:#fff; padding:2px 12px; border-radius:999px; font-size:0.65rem; font-weight:600;">HTML/CSS</span>
+                        <span
+                            style="background:#8B4513; color:#fff; padding:2px 12px; border-radius:999px; font-size:0.65rem; font-weight:600;">Responsivo</span>
+                        <span
+                            style="background:#2C3E50; color:#fff; padding:2px 12px; border-radius:999px; font-size:0.65rem; font-weight:600;">UI/UX</span>
+                    </div>
+                    <a href="https://landingpbarbearia.netlify.app/" target="_blank"
+                        style="color: #8B4513; font-weight: 700;">🔗 Ver Projeto →</a>
+                </div>
+            </article>
+
+            <!-- ⭐ CONFEITARIA -->
+            <article class="project-card">
+                <img src="./img/confeitaria.jpg" alt="Landing Page para Confeitaria">
+                <div class="card-content">
+                    <span
+                        style="background: #D4A574; color: #fff; padding: 2px 14px; border-radius: 999px; font-size: 0.7rem; font-weight: 700; display: inline-block; margin-bottom: 8px;">🧁
+                        Landing Page</span>
+                    <h3>Doces & Sabores · Confeitaria</h3>
+                    <p>Landing page artesanal para confeitaria com receitas exclusivas, depoimentos e identidade visual
+                        acolhedora.</p>
+                    <div style="display: flex; flex-wrap: wrap; gap: 6px; margin: 10px 0;">
+                        <span
+                            style="background:#000; color:#fff; padding:2px 12px; border-radius:999px; font-size:0.65rem; font-weight:600;">HTML/CSS</span>
+                        <span
+                            style="background:#D4A574; color:#000; padding:2px 12px; border-radius:999px; font-size:0.65rem; font-weight:600;">Responsivo</span>
+                        <span
+                            style="background:#8B4513; color:#fff; padding:2px 12px; border-radius:999px; font-size:0.65rem; font-weight:600;">UI/UX</span>
+                    </div>
+                    <a href="https://landingpconfeitaria.netlify.app/" target="_blank"
+                        style="color: #8B4513; font-weight: 700;">🔗 Ver Projeto →</a>
+                </div>
+            </article>
+
+            <!-- ⭐ SOBRANCELHAS -->
+            <article class="project-card">
+                <img src="./img/sobrancelhas.jpg" alt="Landing Page para Sobrancelhas">
+                <div class="card-content">
+                    <span
+                        style="background: #8B5CF6; color: #fff; padding: 2px 14px; border-radius: 999px; font-size: 0.7rem; font-weight: 700; display: inline-block; margin-bottom: 8px;">💜
+                        Landing Page</span>
+                    <h3>Design de Sobrancelhas</h3>
+                    <p>Landing page para serviços de design de sobrancelhas com técnicas exclusivas, depoimentos e
+                        agendamento.</p>
+                    <div style="display: flex; flex-wrap: wrap; gap: 6px; margin: 10px 0;">
+                        <span
+                            style="background:#000; color:#fff; padding:2px 12px; border-radius:999px; font-size:0.65rem; font-weight:600;">HTML/CSS</span>
+                        <span
+                            style="background:#8B5CF6; color:#fff; padding:2px 12px; border-radius:999px; font-size:0.65rem; font-weight:600;">Responsivo</span>
+                        <span
+                            style="background:#2C3E50; color:#fff; padding:2px 12px; border-radius:999px; font-size:0.65rem; font-weight:600;">UI/UX</span>
+                    </div>
+                    <a href="https://landingpsobrancelhas.netlify.app/" target="_blank"
+                        style="color: #8B5CF6; font-weight: 700;">🔗 Ver Projeto →</a>
+                </div>
+            </article>
+
+            <!-- ⭐ LOJA DE ROUPAS (NOVO) -->
+            <article class="project-card">
+                <img src="./img/roupas.jpg" alt="Landing Page para Loja de Roupas">
+                <div class="card-content">
+                    <span
+                        style="background: #1a1a2e; color: #fff; padding: 2px 14px; border-radius: 999px; font-size: 0.7rem; font-weight: 700; display: inline-block; margin-bottom: 8px;">👗
+                        Landing Page</span>
+                    <h3>Mood & Co. · Loja de Roupas</h3>
+                    <p>Landing page moderna para loja de roupas com destaque para coleção, promoções e produtos em
+                        destaque.</p>
+                    <div style="display: flex; flex-wrap: wrap; gap: 6px; margin: 10px 0;">
+                        <span
+                            style="background:#000; color:#fff; padding:2px 12px; border-radius:999px; font-size:0.65rem; font-weight:600;">HTML/CSS</span>
+                        <span
+                            style="background:#1a1a2e; color:#fff; padding:2px 12px; border-radius:999px; font-size:0.65rem; font-weight:600;">Responsivo</span>
+                        <span
+                            style="background:#2C3E50; color:#fff; padding:2px 12px; border-radius:999px; font-size:0.65rem; font-weight:600;">UI/UX</span>
+                    </div>
+                    <a href="https://landingplojaroupas.netlify.app/" target="_blank"
+                        style="color: #1a1a2e; font-weight: 700;">🔗 Ver Projeto →</a>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <!-- ===== SEÇÃO SOBRE ===== -->
+    <section class="about-section" id="sobre">
+        <div class="about-card">
+            <p class="section-tag">Sobre mim</p>
+            <h2>Eu crio soluções digitais que unem beleza, clareza e objetivo.</h2>
+            <p>Meu trabalho foca em transformar ideias em experiências digitais que ajudam clientes a se destacarem e
+                conquistarem mais atenção.</p>
+        </div>
+        <div class="skills-card">
+            <h3>Competências</h3>
+            <ul>
+                <li>Desenvolvimento front-end</li>
+                <li>Design de interface</li>
+                <li>Landing pages</li>
+                <li>Sites institucionais</li>
+                <li>UX e experiência do usuário</li>
+                <li>Full-Stack (Node.js + MySQL)</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- ===== SEÇÃO CONTATO ===== -->
+    <section class="contact-section" id="contato">
+        <p class="section-tag">Contato</p>
+        <h2>Pronto para criar algo incrível para o seu cliente?</h2>
+        <p>Vamos conversar sobre o próximo projeto e transformar sua ideia em uma solução profissional.</p>
+
+        <div style="display: flex; gap: 16px; justify-content: center; flex-wrap: wrap; margin-top: 24px;">
+            <a href="https://www.linkedin.com/in/richardangelo99/" target="_blank"
+                style="display: inline-flex; align-items: center; gap: 10px; background: #0A66C2; color: #fff; padding: 14px 32px; border-radius: 999px; text-decoration: none; font-weight: 600; transition: 0.3s;">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="white">
+                    <path
+                        d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" />
+                </svg>
+                LinkedIn
+            </a>
+
+            <a href="https://wa.me/5511971921357?text=Ol%C3%A1!%20Encontrei%20seu%20portf%C3%B3lio%20e%20gostaria%20de%20conversar%20sobre%20um%20projeto.%20Poderia%20me%20passar%20mais%20informa%C3%A7%C3%B5es%3F"
+                target="_blank"
+                style="display: inline-flex; align-items: center; gap: 10px; background: #25D366; color: #fff; padding: 14px 32px; border-radius: 999px; text-decoration: none; font-weight: 600; transition: 0.3s;">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="white">
+                    <path
+                        d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+                </svg>
+                WhatsApp
+            </a>
+        </div>
+    </section>
+
+    <script src="./scripts.js"></script>
+</body>
+
+</html>

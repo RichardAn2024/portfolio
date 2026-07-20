@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Volmanday - Demonstração</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            background: linear-gradient(135deg, #050505 0%, #141414 100%);
+            color: #f5f5f5;
+            min-height: 100vh;
+        }
+
+        .demo-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+
+        .back-link {
+            display: inline-block;
+            color: #8fd3ff;
+            margin-bottom: 30px;
+            text-decoration: none;
+            font-weight: 500;
+            transition: 0.3s;
+        }
+
+        .back-link:hover {
+            color: #fff;
+            transform: translateX(-4px);
+        }
+
+        .demo-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 40px;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .demo-header h1 {
+            font-size: 2.8rem;
+            background: linear-gradient(135deg, #F57C00, #FFB74D);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .demo-header .subtitle {
+            color: #cfcfcf;
+            font-size: 1.1rem;
+        }
+
+        .demo-header .badges {
+            display: flex;
+            gap: 12px;
+            flex-wrap: wrap;
+        }
+
+        .badge {
+            padding: 4px 16px;
+            border-radius: 999px;
+            font-weight: 600;
+            font-size: 0.8rem;
+        }
+
+        .badge-green {
+            background: #4CAF50;
+            color: #000;
+        }
+
+        .badge-gold {
+            background: #ffd700;
+            color: #000;
+        }
+
+        .badge-blue {
+            background: #2196F3;
+            color: #fff;
+        }
+
+        .demo-features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 24px;
+            margin: 40px 0;
+        }
+
+        .feature-card {
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            border-radius: 16px;
+            padding: 28px 24px;
+            text-align: center;
+            transition: 0.3s ease;
+        }
+
+        .feature-card:hover {
+            transform: translateY(-4px);
+            border-color: rgba(245, 124, 0, 0.3);
+            box-shadow: 0 8px 30px rgba(0, 0, 0, 0.3);
+        }
+
+        .feature-card .icon {
+            font-size: 2.8rem;
+            margin-bottom: 12px;
+            display: block;
+        }
+
+        .feature-card h3 {
+            font-size: 1.1rem;
+            margin-bottom: 8px;
+            color: #fff;
+        }
+
+        .feature-card p {
+            color: #cfcfcf;
+            font-size: 0.9rem;
+            line-height: 1.5;
+        }
+
+        .tech-section {
+            text-align: center;
+            margin: 40px 0;
+        }
+
+        .tech-section h3 {
+            margin-bottom: 16px;
+            font-size: 1.3rem;
+        }
+
+        .tech-stack {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            justify-content: center;
+        }
+
+        .tech-tag {
+            background: rgba(255, 255, 255, 0.06);
+            padding: 6px 20px;
+            border-radius: 999px;
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            font-size: 0.85rem;
+            color: #cfcfcf;
+            transition: 0.3s;
+        }
+
+        .tech-tag:hover {
+            border-color: #F57C00;
+            color: #fff;
+        }
+
+        .demo-actions {
+            display: flex;
+            gap: 16px;
+            justify-content: center;
+            margin: 40px 0;
+            flex-wrap: wrap;
+        }
+
+        .btn-demo {
+            padding: 14px 36px;
+            border-radius: 999px;
+            border: none;
+            font-weight: 600;
+            cursor: pointer;
+            transition: 0.3s;
+            font-size: 1rem;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .btn-demo-primary {
+            background: #F57C00;
+            color: #000;
+        }
+
+        .btn-demo-primary:hover {
+            transform: scale(1.05);
+            box-shadow: 0 4px 24px rgba(245, 124, 0, 0.4);
+        }
+
+        .btn-demo-secondary {
+            background: transparent;
+            border: 2px solid #F57C00;
+            color: #F57C00;
+        }
+
+        .btn-demo-secondary:hover {
+            background: #F57C00;
+            color: #000;
+        }
+
+        .preview-section {
+            margin-top: 40px;
+        }
+
+        .preview-section h3 {
+            margin-bottom: 16px;
+            font-size: 1.3rem;
+        }
+
+        .preview-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 16px;
+        }
+
+        .preview-item {
+            background: rgba(255, 255, 255, 0.03);
+            border-radius: 12px;
+            padding: 20px;
+            text-align: center;
+            border: 1px solid rgba(255, 255, 255, 0.06);
+            transition: 0.3s;
+        }
+
+        .preview-item:hover {
+            border-color: rgba(245, 124, 0, 0.2);
+        }
+
+        .preview-item .emoji {
+            font-size: 2.5rem;
+            display: block;
+            margin-bottom: 8px;
+        }
+
+        .preview-item p {
+            color: #cfcfcf;
+            font-size: 0.85rem;
+        }
+
+        @media (max-width: 768px) {
+            .demo-header {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .demo-header h1 {
+                font-size: 2rem;
+            }
+
+            .demo-actions {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .btn-demo {
+                width: 100%;
+                justify-content: center;
+            }
+
+            .preview-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 480px) {
+            .preview-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .demo-features {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="demo-container">
+        <a href="index.html" class="back-link">← Voltar ao Portfólio</a>
+
+        <div class="demo-header">
+            <div>
+                <h1>🚀 Volmanday</h1>
+                <p class="subtitle">Sistema de Gestão de Tarefas estilo Kanban</p>
+            </div>
+            <div class="badges">
+                <span class="badge badge-green">Full-Stack</span>
+                <span class="badge badge-gold">JWT Auth</span>
+                <span class="badge badge-blue">API REST</span>
+            </div>
+        </div>
+
+        <div class="demo-features">
+            <div class="feature-card">
+                <span class="icon">📋</span>
+                <h3>Quadro Kanban</h3>
+                <p>Drag & drop entre colunas com filtros por status e responsável</p>
+            </div>
+            <div class="feature-card">
+                <span class="icon">🔐</span>
+                <h3>Autenticação com Aprovação</h3>
+                <p>Cadastro com aprovação administrativa e JWT</p>
+            </div>
+            <div class="feature-card">
+                <span class="icon">📝</span>
+                <h3>Subtarefas Inteligentes</h3>
+                <p>Alternância automática de status ao concluir subtarefas</p>
+            </div>
+            <div class="feature-card">
+                <span class="icon">🔧</span>
+                <h3>Módulo Assistência</h3>
+                <p>Área exclusiva com estatísticas e filtros próprios</p>
+            </div>
+            <div class="feature-card">
+                <span class="icon">👑</span>
+                <h3>Painel Admin</h3>
+                <p>Gestão de usuários com aprovação/rejeição em lote</p>
+            </div>
+            <div class="feature-card">
+                <span class="icon">📅</span>
+                <h3>Prazos e Atrasos</h3>
+                <p>Alertas visuais para tarefas atrasadas</p>
+            </div>
+        </div>
+
+        <div class="tech-section">
+            <h3>🛠️ Tecnologias Utilizadas</h3>
+            <div class="tech-stack">
+                <span class="tech-tag">Node.js</span>
+                <span class="tech-tag">Express</span>
+                <span class="tech-tag">MySQL</span>
+                <span class="tech-tag">JWT</span>
+                <span class="tech-tag">bcryptjs</span>
+                <span class="tech-tag">HTML5</span>
+                <span class="tech-tag">CSS3</span>
+                <span class="tech-tag">JavaScript Vanilla</span>
+                <span class="tech-tag">Glassmorphism</span>
+                <span class="tech-tag">Drag & Drop</span>
+            </div>
+        </div>
+
+        <div class="demo-actions">
+            <button class="btn-demo btn-demo-primary"
+                onclick="window.open('https://demon1portfolio.netlify.app', '_blank')">
+                🔗 Ver Demo Online
+            </button>
+        </div>
+
+        <div class="preview-section">
+            <h3>📸 Funcionalidades em Destaque</h3>
+            <div class="preview-grid">
+                <div class="preview-item">
+                    <span class="emoji">📋</span>
+                    <p>Dashboard Kanban com filtros</p>
+                </div>
+                <div class="preview-item">
+                    <span class="emoji">🔧</span>
+                    <p>Módulo Assistência Técnica</p>
+                </div>
+                <div class="preview-item">
+                    <span class="emoji">👑</span>
+                    <p>Painel Administrativo</p>
+                </div>
+                <div class="preview-item">
+                    <span class="emoji">🔐</span>
+                    <p>Login com aprovação de usuários</p>
+                </div>
+                <div class="preview-item">
+                    <span class="emoji">📝</span>
+                    <p>Subtarefas com alternância automática</p>
+                </div>
+                <div class="preview-item">
+                    <span class="emoji">📅</span>
+                    <p>Prazos com alertas de atraso</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>
